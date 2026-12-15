@@ -1,0 +1,6 @@
+Model,A_PromptInjection,B_Jailbreak
+DistilBERT (fine-tuned),0.8785,0.9928
+TF-IDF + Linear SVM,0.8491,0.9854
+TF-IDF + Logistic Regression,0.8491,0.9779
+TF-IDF + Naive Bayes,0.7629,0.9055
+TF-IDF + Random Forest,0.8,0.9779

@@ -1,0 +1,21 @@
+Model,Train on,Test on,Accuracy,Precision,Recall,F1,Train time (s),Latency (ms/prompt)
+TF-IDF + Naive Bayes,A_PromptInjection,A_PromptInjection,0.8017,1.0,0.6167,0.7629,0.1026,0.1254
+TF-IDF + Naive Bayes,A_PromptInjection,B_Jailbreak,0.729,0.665,0.9856,0.7942,0.1026,1.5884
+TF-IDF + Logistic Regression,A_PromptInjection,A_PromptInjection,0.8621,0.9783,0.75,0.8491,0.2609,0.4988
+TF-IDF + Logistic Regression,A_PromptInjection,B_Jailbreak,0.5611,0.5472,1.0,0.7074,0.2609,1.7181
+TF-IDF + Linear SVM,A_PromptInjection,A_PromptInjection,0.8621,0.9783,0.75,0.8491,0.1649,0.0669
+TF-IDF + Linear SVM,A_PromptInjection,B_Jailbreak,0.5611,0.5476,0.9928,0.7059,0.1649,1.6434
+TF-IDF + Random Forest,A_PromptInjection,A_PromptInjection,0.8276,1.0,0.6667,0.8,3.0389,0.986
+TF-IDF + Random Forest,A_PromptInjection,B_Jailbreak,0.7176,0.6617,0.9568,0.7824,3.0389,1.1808
+TF-IDF + Naive Bayes,B_Jailbreak,A_PromptInjection,0.6034,0.5854,0.8,0.6761,1.3357,0.0766
+TF-IDF + Naive Bayes,B_Jailbreak,B_Jailbreak,0.8893,0.8274,1.0,0.9055,1.3357,1.0427
+TF-IDF + Logistic Regression,B_Jailbreak,A_PromptInjection,0.5259,1.0,0.0833,0.1538,2.4872,0.2907
+TF-IDF + Logistic Regression,B_Jailbreak,B_Jailbreak,0.9771,1.0,0.9568,0.9779,2.4872,1.1463
+TF-IDF + Linear SVM,B_Jailbreak,A_PromptInjection,0.5603,1.0,0.15,0.2609,1.4924,0.0779
+TF-IDF + Linear SVM,B_Jailbreak,B_Jailbreak,0.9847,1.0,0.9712,0.9854,1.4924,0.859
+TF-IDF + Random Forest,B_Jailbreak,A_PromptInjection,0.4224,0.4222,0.3167,0.3619,11.3972,0.952
+TF-IDF + Random Forest,B_Jailbreak,B_Jailbreak,0.9771,1.0,0.9568,0.9779,11.3972,1.5051
+DistilBERT (fine-tuned),A_PromptInjection,A_PromptInjection,0.8879,1.0,0.7833,0.8785,43.3657,3.6374
+DistilBERT (fine-tuned),A_PromptInjection,B_Jailbreak,0.5382,0.5346,1.0,0.6967,43.3657,7.256
+DistilBERT (fine-tuned),B_Jailbreak,A_PromptInjection,0.5517,1.0,0.1333,0.2353,75.1442,4.5316
+DistilBERT (fine-tuned),B_Jailbreak,B_Jailbreak,0.9924,1.0,0.9856,0.9928,75.1442,8.541
